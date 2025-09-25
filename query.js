@@ -437,7 +437,7 @@ update_policyholders_by_firstName:async(db)=>{
 },
 update_policyholders_by_beneficiaries:async(db)=>{
     const collection = db.collection("policyHolders")
-    let new_beneficiary_name = "Zainab Qureshi"
+    let new_beneficiary_name = "Jack Smith"
     let query = {'Beneficiaries.name':"Junaid Khan"}
     let modify = {$set:{'Beneficiaries.$.name':new_beneficiary_name}}
     let docs = await collection.updateOne(query,modify)
